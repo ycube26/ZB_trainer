@@ -10,7 +10,7 @@ A web application for learning and drilling the full ZB method (**493 ZBLL** cas
 
 **Try it online:** ZB Coach can also be accessed at <https://ycube26.github.io/zb-coach/> (progress is stored locally in your browser with JSON export/import).
 
-All code, generated SVG diagrams, and documentation in this repository are self-contained and released under the [MIT License](LICENSE). Case diagrams (top-down 2D last-layer views for ZBLL/PLL, 3D isometric F2L-slot + U-layer EO views for ZBLS) are synthesized live as crisp vector SVGs from the built-in 3×3 cube simulator — no external image assets required.
+All code, generated SVG diagrams, and documentation in this repository are self-contained and released under the [MIT License](LICENSE). Case diagrams (top-down 2D last-layer views for ZBLL/PLL, 3D isometric F2L-slot + U-layer EO views for ZBLS) are synthesized live as crisp vector SVGs from the built-in 3×3 cube simulator, with no external image assets required.
 
 ## Quick Start
 
