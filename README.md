@@ -6,11 +6,11 @@
 [![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero%20(stdlib%20only)-blueviolet.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Unified, zero-dependency web application for learning and drilling the full ZB method (**493 ZBLL** cases — 472 ZBLL + 21 PLL — and **305 ZBLS** cases, **1,384** curated algorithms).
+A web application for learning and drilling the full ZB method (**493 ZBLL** cases — 472 ZBLL + 21 PLL — and **305 ZBLS** cases, **1,384** curated algorithms).
 
-**Try it online:** ZB Coach can also be accessed directly at <https://ycube26.github.io/zb-coach/> (progress is stored locally in your browser with JSON export/import).
+**Try it online:** ZB Coach can also be accessed at <https://ycube26.github.io/zb-coach/> (progress is stored locally in your browser with JSON export/import).
 
-All code, generated SVG diagrams, and documentation in this repository are **100% self-contained** and released under the [MIT License](LICENSE). Case diagrams (top-down 2D last-layer views for ZBLL/PLL, 3D isometric F2L-slot + U-layer EO views for ZBLS) are synthesized live as crisp vector SVGs directly from the built-in 3×3 cube simulator — no external image assets or scraping scripts required.
+All code, generated SVG diagrams, and documentation in this repository are self-contained and released under the [MIT License](LICENSE). Case diagrams (top-down 2D last-layer views for ZBLL/PLL, 3D isometric F2L-slot + U-layer EO views for ZBLS) are synthesized live as crisp vector SVGs from the built-in 3×3 cube simulator — no external image assets or scraping scripts required.
 
 ## Quick Start
 
